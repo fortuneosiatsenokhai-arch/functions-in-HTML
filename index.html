@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions in Javascript</title>
+</head>
+<body>
+    <h2>Javascript Functions</h2>
+    <button onclick="add(x,y)">Add</button>
+    <hr>
+    <button onclick="subtract(x,y)">Subtract</button>
+    <hr>
+    <p id="demo1"></p>
+    <p id="demo"></p>
+    <script>
+        var x=10
+        var y=20
+        function add(x,y){
+            sum=x+y
+            document.getElementById("demo").innerHTML=sum
+  }
+  function subtract(x,y){
+    sub=y-x
+    document.getElementById("demo1").innerHTML=sub
+  }
+  </script>
+</body>
+</html>
